@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+    <style>
+        /* Font Import */
+
+        /* Social Media Section */
+        #social-media {
+            background: #f9f9f9;
+            min-height: 100vh;
+        }
+
+        .m-heading {
+            font-family: 'Baloo Tamma 2', cursive;
+            color: #007bff;
+            font-weight: 700;
+            font-size: 2.5rem;
+        }
+
+        /* Base card style */
+        .media_link {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+            padding: 15px;
+            transition: transform 0.3s ease, background 0.3s ease;
+            text-decoration: none;
+        }
+
+        /* Instagram */
+        .media_link[href*="instagram"] {
+            border: 2px solid #E1306C;
+        }
+
+        .media_link[href*="instagram"]:hover {
+            background: #E1306C;
+            color: #fff;
+        }
+
+        .media_link[href*="instagram"]:hover i {
+            color: #fff;
+        }
+
+        /* Facebook */
+        .media_link[href*="facebook"] {
+            border: 2px solid #1877F2;
+        }
+
+        .media_link[href*="facebook"]:hover {
+            background: #1877F2;
+            color: #fff;
+        }
+
+        .media_link[href*="facebook"]:hover i {
+            color: #fff;
+        }
+
+        /* YouTube */
+        .media_link[href*="youtube"] {
+            border: 2px solid #FF0000;
+        }
+
+        .media_link[href*="youtube"]:hover {
+            background: #FF0000;
+            color: #fff;
+        }
+
+        .media_link[href*="youtube"]:hover i {
+            color: #fff;
+        }
+
+        /* Text inside cards */
+        .media_link h3 {
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+
+    <title>Portfolio</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="bg-dark text-white p-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Logo -->
+                <div class="col-md-6 col-12 d-flex align-items-center mb-2 mb-md-0">
+                    <img src="https://copilot.microsoft.com/th/id/BCO.c8ba7c08-4a90-49ec-9ed3-e35969932e59.png"
+                        alt="brand logo" class="brand-logo me-2" height="80px" width="70px">
+                    <h4 class="m-0">Astitwa Academy</h4>
+                </div>
+                <!-- Navigation -->
+                <div class="col-md-6 col-12">
+                    <nav class="d-flex justify-content-md-end justify-content-center flex-wrap">
+                        <a href="my.html" class="nav-link text-white">Home</a>
+                        <a href="book.html" class="nav-link text-white">Book</a>
+                        <a href="#" class="nav-link text-white">Resume</a>
+                        <a href="contact.html" class="nav-link text-white">Contact</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <section style="height: 100vh;">
+        <div id="social-media" class="container-fluid">
+            <div class="container text-black py-5">
+                <h4 class="text-secondary">Social-Media</h4>
+                <h1 class="m-heading">Let's be friends</h1>
+                <div class="row pt-5">
+
+                    <!-- LinkedIn -->
+                    <a class="col-3 media_link btn text-black" href="https://www.facebook.com/mithilesh.pandey.330467"
+                        target="_blank">
+                        <div class="row">
+                            <div class="col-6 d-flex justify-content-start">
+                                <h3 class="m-0 pt-2 text-black">F-B</h3>
+                            </div>
+                            <div class="col-6 d-flex justify-content-end align-items-center">
+                                <i class="fab fa-facebook fa-2x text-light"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a class="col-3 media_link btn text-black"
+                        href="https://www.instagram.com/mithileshkumar6464?igsh=amk4cTJldmlmdzhw" target="_blank">
+                        <div class="row">
+                            <div class="col-6 d-flex justify-content-start">
+                                <h3 class="m-0 pt-2 text-black">Insta</h3>
+                            </div>
+                            <div class="col-6 d-flex justify-content-end align-items-center">
+                                <i class="fab fa-instagram fa-2x text-light"></i>
+                            </div>
+                        </div>
+                    </a>
+
+
+
+                    <!-- YouTube -->
+                    <a class="col-3 media_link btn text-black" href="UC1_R2UzykdYgpl44-uwaNrw" target="_blank">
+                        <div class="row">
+                            <div class="col-6 d-flex justify-content-start">
+                                <h3 class="m-0 pt-2 text-black">YouTube</h3>
+                            </div>
+                            <div class="col-6 d-flex justify-content-end align-items-center">
+                                <i class="fab fa-youtube fa-2x text-light"></i>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3 mt-4">
+    Copyright &copy; Created by Astitwa Academy
+</footer>
+
+<!-- Bootstrap JS (for responsive navbar if needed later) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
